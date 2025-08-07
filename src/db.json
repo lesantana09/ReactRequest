@@ -1,0 +1,28 @@
+{
+  "users": [
+    {
+      "id": "alice123",
+      "name": "Alice"
+    },
+    {
+      "id": "bob456",
+      "name": "Bob"
+    },
+    {
+      "id": "charlie789",
+      "name": "Charlie"
+    },
+    {
+      "id": "chespirito",
+      "name": "Chaves"
+    },
+    {
+      "id": "bacana",
+      "name": "Suave"
+    },
+    {
+      "id": "lele",
+      "name": "leandro"
+    }
+  ]
+}
